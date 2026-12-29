@@ -1,5 +1,17 @@
 # Slidecast
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Whisper-412991?style=for-the-badge" alt="Whisper" />
+  <img src="https://img.shields.io/badge/Mistral%20AI-FA520F?style=for-the-badge&amp;logo=mistralai&amp;logoColor=white" alt="Mistral AI" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React" /><br/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&amp;logo=sqlalchemy&amp;logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&amp;logo=vite&amp;logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+</p>
+
 Un'applicazione desktop che trasforma una lezione registrata e i suoi appunti Markdown in un insieme di slide che seguono l'audio: Whisper trascrive la registrazione, un modello linguistico scrive le schede, e ogni slide viene agganciata al momento della lezione in cui il suo contenuto viene davvero pronunciato, così la presentazione scorre insieme alla voce.
 
 ## Indice
